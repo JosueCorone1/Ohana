@@ -1,0 +1,41 @@
+name: Trabajo de Ohana
+description: Vincula una mejora o un defecto con el ticket de Jira correspondiente.
+title: "[OH-] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Completa la clave en el título, por ejemplo `[OH-123] Mejorar el foco del menú`.
+        Este repositorio es público. Usa datos ficticios y omite información personal o clínica y credenciales.
+  - type: input
+    id: jira
+    attributes:
+      label: Clave y enlace de Jira
+      placeholder: "OH-123 · https://arquitectura5.atlassian.net/browse/OH-123"
+    validations:
+      required: true
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Contexto y objetivo
+      description: Describe a quién afecta, el resultado buscado y los tickets que bloquean el trabajo.
+    validations:
+      required: true
+  - type: textarea
+    id: criterios
+    attributes:
+      label: Criterios de aceptación o pasos para reproducir
+      placeholder: |
+        Dado un escenario inicial
+        Cuando realizo una acción
+        Entonces observo el resultado esperado
+        Si es un defecto, indica también el resultado real.
+    validations:
+      required: true
+  - type: textarea
+    id: evidencia
+    attributes:
+      label: Evidencia o plan de prueba
+      description: Adjunta capturas anonimizadas si cambia la interfaz o indica cómo se comprobará el caso.
+    validations:
+      required: true
